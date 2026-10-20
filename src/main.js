@@ -32,12 +32,11 @@ addEventListener('keydown', (e) => (keys[e.code] = true));
 addEventListener('keyup', (e) => (keys[e.code] = false));
 
 const clock = new THREE.Clock();
-const speed = 6; // units per second
+const speed = 6; 
 
 function animate() {
   requestAnimationFrame(animate);
-  const dt = clock.getDelta(); // time since last frame, so speed is the same on any computer
-
+  const dt = clock.getDelta(); 
 
   const dir = new THREE.Vector3();
   if (keys.KeyW || keys.ArrowUp) dir.z -= 1;
@@ -45,9 +44,9 @@ function animate() {
   if (keys.KeyA || keys.ArrowLeft) dir.x -= 1;
   if (keys.KeyD || keys.ArrowRight) dir.x += 1;
   if (dir.lengthSq() > 0) {
-    dir.normalize(); // stops diagonal movement being faster
+    dir.normalize(); 
     player.position.addScaledVector(dir, speed * dt);
-    player.rotation.y = Math.atan2(dir.x, dir.z); // face the way you walk
+    player.rotation.y = Math.atan2(dir.x, dir.z); 
   }
 
   const target = player.position.clone().add(new THREE.Vector3(0, 6, 10));
