@@ -1,1 +1,9 @@
-body { margin: 0; overflow: hidden; }
+body { margin: 0; overflow: hidden; font-family: system-ui, sans-serif; }
+#help { position: fixed; left: 12px; top: 12px; background: rgba(0,0,0,.6); color: #fff;
+  padding: 6px 10px; border-radius: 6px; font-size: 14px; }
+#prompt { position: fixed; left: 50%; bottom: 15%; transform: translateX(-50%);
+  background: rgba(0,0,0,.75); color: #fff; padding: 8px 14px; border-radius: 8px; display: none; }
+#panel { position: fixed; left: 50%; top: 50%; transform: translate(-50%,-50%);
+  width: min(480px, 90vw); background: #fff; color: #111; padding: 20px 24px;
+  border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.3); display: none; }
+#panel small { color: #666; }
